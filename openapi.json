@@ -7,7 +7,7 @@
       "url": "https://amica.dev",
       "email": "assistenza@gestionaleamica.com"
     },
-    "version": "3.3.8",
+    "version": "3.3.9",
     "x-logo": {
       "url": "https://gestionaleamica.com/assets/img/Logo_Amica_Scritta.png",
       "altText": "Amica: tutto il software che serve per gestire la tua azienda"
@@ -72940,17 +72940,17 @@
           },
           "provvigioneAgente": {
             "type": "number",
-            "description": "Provvigione corrisposta all'agente, in percentuale.",
+            "description": "Provvigione corrisposta all'agente, in percentuale dell'importo della riga.\nIl valore è una frazione: `0.10` corrisponde al 10%.",
             "format": "double",
             "nullable": true,
-            "example": 10.0
+            "example": 0.10
           },
           "provvigioneCapoArea": {
             "type": "number",
-            "description": "Provvigione corrisposta al capo area, in percentuale.",
+            "description": "Provvigione corrisposta al capo area, in percentuale dell'importo della riga.\nIl valore è una frazione: `0.05` corrisponde al 5%.",
             "format": "double",
             "nullable": true,
-            "example": 5.0
+            "example": 0.05
           },
           "prezzoId": {
             "type": "integer",
@@ -77779,17 +77779,17 @@
           },
           "provvigioneAgente": {
             "type": "number",
-            "description": "Provvigione corrisposta all'agente, in percentuale.",
+            "description": "Provvigione corrisposta all'agente, in percentuale.\nIl valore è una frazione: `0.05` corrisponde al 5%.",
             "format": "double",
             "nullable": true,
-            "example": 5.00
+            "example": 0.05
           },
           "provvigioneCapoArea": {
             "type": "number",
-            "description": "Provvigione corrisposta al capo area, in percentuale.",
+            "description": "Provvigione corrisposta al capo area, in percentuale.\nIl valore è una frazione: `0.025` corrisponde al 2,5%.",
             "format": "double",
             "nullable": true,
-            "example": 2.50
+            "example": 0.025
           }
         },
         "additionalProperties": false,
